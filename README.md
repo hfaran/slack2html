@@ -4,6 +4,15 @@
 
 Export and view your entire team's Slack history (even on a free plan)
 as HTML (in channels)!
+
+> **You may not need this project.** `slack-export-viewer` can now export HTML itself, and
+> `slack2html` just calls it:
+>
+> ```bash
+> pip install slack-export-viewer
+> slack-export-viewer -z /path/to/export/zip --html-only -o /path/to/output/dir
+> ```
+
 ![Preview](screenshot.png)
 
 ## Usage
@@ -15,7 +24,15 @@ as HTML (in channels)!
 * Wait for it to complete
 * Refresh the page and download the export (.zip file) into whatever directory
 
-### 2) Point `slack2html` to it
+### 2) Install the requirements
+
+You need Python 3.12 or newer.
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3) Point `slack2html` to it
 
 Point slack2html to the .zip file and let it do its magic
 
